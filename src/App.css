@@ -1,0 +1,143 @@
+.container {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #222;
+}
+
+.info-card,
+.panel,
+.metrics,
+.historial {
+  margin: 20px auto;
+  padding: 15px;
+  width: 75%;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+select,
+input {
+  margin: 10px;
+  padding: 9px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+input {
+  width: 120px;
+}
+
+button {
+  margin: 10px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #222;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #444;
+  transform: scale(1.04);
+}
+
+.metrics {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background-color: #222;
+  color: white;
+}
+
+.listo {
+  background-color: #fff3cd;
+}
+
+.ejecutando {
+  background-color: #cfe2ff;
+  transform: scale(1.03);
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.terminado {
+  background-color: #d1e7dd;
+}
+
+.gantt {
+  margin-top: 30px;
+}
+
+.gantt-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  min-height: 50px;
+}
+
+.gantt-item {
+  background-color: #222;
+  color: white;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 8px;
+  min-width: 45px;
+  animation: aparecer 0.3s ease-in-out;
+}
+
+.historial {
+  text-align: left;
+}
+
+.historial h3 {
+  text-align: center;
+}
+
+.historial li {
+  margin-bottom: 8px;
+}
+
+.success {
+  color: #198754;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
